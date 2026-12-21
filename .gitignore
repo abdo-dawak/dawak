@@ -1,0 +1,17 @@
+# build output
+build/
+app/build/
+.gradle/
+local.properties
+*.iml
+.idea/
+
+# signing material: the upload key and its password never enter the repository
+*.p12
+*.jks
+*.keystore
+signing*.env
+pass.txt
+
+# kotlin build logs
+.kotlin/

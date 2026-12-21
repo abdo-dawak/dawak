@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دواك</string>
+    <string name="search_hint">ابحث بالعربي أو الإنجليزي</string>
+    <string name="price">السعر</string>
+    <string name="composition">المادة الفعالة</string>
+    <string name="drug_class">التصنيف</string>
+    <string name="manufacturer">الشركة المنتجة</string>
+    <string name="route">الشكل الدوائي</string>
+    <string name="settings">الإعدادات</string>
+    <string name="favorites">المفضلة</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">ليلي</string>
+    <string name="empty">لا يوجد دواء بهذا البحث</string>
+    <string name="fav_empty">مفيش أدوية في المفضلة لسه — دوس على النجمة في أي دواء عشان تضيفه.</string>
+    <string name="search_history_title">سجل البحث</string>
+    <string name="search_history_empty">ابحث عن أي دوا، وسجل بحثك هيظهر هنا.</string>
+    <string name="search_error">مش قادرين نقرا فهرس الأدوية. دي مش معناها إن مفيش نتايج — اقفل التطبيق وافتحه تاني.</string>
+    <string name="detail_load_error">مش قادرين نقرا بيانات الدوا ده. اقفل التطبيق وافتحه تاني.</string>
+    <string name="egp">ج.م</string>
+    <string name="price_unknown">السعر غير متاح</string>
+    <string name="unknown_name">بدون اسم</string>
+    <string name="result_count">%1$d نتيجة</string>
+    <string name="result_count_more">+%1$d نتيجة</string>
+
+    <!-- chips -->
+    <string name="chip_all">الكل</string>
+    <string name="chip_antibiotics">مضادات حيوية</string>
+    <string name="chip_pain">مسكنات</string>
+    <string name="chip_heart">ضغط وقلب</string>
+    <string name="chip_sugar">سكر</string>
+    <string name="chip_vitamins">فيتامينات</string>
+    <string name="chip_skin">جلد وشعر</string>
+    <string name="chip_respiratory">تنفس وحساسية</string>
+    <string name="chip_digestive">معدة وهضم</string>
+
+    <!-- clinical -->
+    <string name="indications">الاستخدامات</string>
+    <string name="contraindications">موانع الاستخدام</string>
+    <string name="withdrawn_title">تحذير عن المادة الفعالة</string>
+    <string name="warning_title_substance">تحذير عن المادة الفعالة</string>
+    <string name="warning_title_product">تحذير عن المنتج</string>
+    <string name="warn_row">عليه تحذير</string>
+    <string name="clinical_no_eda_indication">هيئة الدواء المصرية مش منشورة عنها مؤشرات معتمدة للمنتج ده.</string>
+    <string name="clinical_eda_scope">قائمة هيئة الدواء المصرية اللي عندنا بتغطي الأدوية اللي بتتصرف بدون وصفة طبية، والمنتج ده مش منها.</string>
+    <string name="clinical_approved_text">المؤشر المعتمد:</string>
+    <string name="clinical_read_error">مش قادرين نقرا بيانات هيئة الدواء للدوا ده دلوقتي. اقفل التطبيق وافتحه تاني.</string>
+    <!-- active-ingredient uses: shown only when the EDA publishes no indication for this product -->
+    <string name="ing_uses_title">استخدامات المادة الفعالة</string>
+    <string name="ing_uses_note">دي استخدامات المادة الفعالة، وممكن تختلف عن استخدامات الدواء نفسه.</string>
+    <!-- The source name on its own line. Empty means it is not named; fill it in to name the list. -->
+    <string name="ing_uses_source"></string>
+    <string name="ing_uses_of">المادة الفعالة: %1$s</string>
+    <string name="ing_uses_of_many">المواد الفعالة: %1$s</string>
+    <!-- nothing is known for this product's substances: a data gap, said out loud -->
+    <string name="ing_uses_missing">الاستخدامات مش متاحة للمادة دي.</string>
+    <string name="search_history_clear">امسح سجل البحث</string>
+    <string name="search_history_clear_hint">سجل البحث بيتخزن على تليفونك بس، ومحدش بيشوفه غيرك.</string>
+    <string name="search_history_cleared">سجل البحث اتمسح.</string>
+
+    <!-- crash screen: what he sees instead of the app disappearing -->
+    <string name="crash_title">التطبيق قفل فجأة</string>
+    <string name="crash_body">حصل خطأ غير متوقع في التطبيق، وآسفين على ده.</string>
+    <string name="crash_kept">المفضلة وسجل البحث اللي على تليفونك زي ما هما، مفيش حاجة منهم ضاعت.</string>
+    <string name="crash_restart">افتح التطبيق تاني</string>
+    <string name="crash_copy">انسخ التفاصيل</string>
+    <string name="crash_send">ابعت التفاصيل</string>
+    <string name="crash_send_hint">لو الحكاية اتكررت، ابعت التفاصيل دي وهنصلحها.</string>
+    <string name="crash_details">تفاصيل تقنية</string>
+    <string name="crash_copied">التفاصيل اتنسخت.</string>
+    <string name="crash_no_detail">مفيش تفاصيل متسجلة.</string>
+
+    <string name="us_label_title">الملصق الأمريكي للمادة الفعالة</string>
+    <string name="us_label_warning">دي نصوص من ملصق إدارة الغذاء والدواء الأمريكية (openFDA) للمادة الفعالة نفسها، مش استخدامات الدواء المصري ده ومش موانعه. ممكن تكون مختلفة عن اللي متسجل في مصر — متعتمدش عليها كتعليمات للدواء ده.</string>
+    <string name="us_label_setting">إظهار الملصق الأمريكي للمادة الفعالة</string>
+    <string name="us_label_setting_hint">مقفول افتراضيًا. لما يتفتح، شاشة الدواء بتضيف قسم واضح إنه ملصق أمريكي للمادة الفعالة، مش استخدامات الدواء المصري.</string>
+
+    <!-- detail / disclaimer -->
+    <string name="detail_disclaimer">دواك فهرس بحث أوفلاين، مش أداة تشخيص أو وصف. السعر ممكن يكون اتغير — اتأكد من الصيدلية. هيئة الدواء المصرية مش بتنشر موانع استخدام، وغياب خانة الموانع مش معناه إن الدوا آمن. لو عندك حالة مرضية أو بتاخد أدوية تانية اسأل الطبيب أو الصيدلي.</string>
+
+    <!-- settings -->
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_version">دواك %1$s — فهرس أدوية مصري أوفلاين بالكامل، ٢٥٠٦٦ دواء، بدون إعلانات وبدون أي صلاحية إنترنت.</string>
+
+    <!-- dosage forms -->
+    <string name="form_shampoo">Shampoo</string>
+    <string name="form_cream">Cream</string>
+    <string name="form_ointment">Ointment</string>
+    <string name="form_gel">Gel</string>
+    <string name="form_lotion">Lotion</string>
+    <string name="form_liniment">Liniment</string>
+    <string name="form_eye_drops">Eye drops</string>
+    <string name="form_ear_drops">Ear drops</string>
+    <string name="form_drops">Drops</string>
+    <string name="form_nasal_spray">Nasal spray</string>
+    <string name="form_spray">Spray</string>
+    <string name="form_eff">Effervescent</string>
+    <string name="form_vag_tablet">Vaginal tablet</string>
+    <string name="form_tablets">Tablet</string>
+    <string name="form_capsules">Capsule</string>
+    <string name="form_syrup">Syrup</string>
+    <string name="form_solution">Solution</string>
+    <string name="form_ampoules">Ampoule</string>
+    <string name="form_vial">Vial</string>
+    <string name="form_injection">Injection</string>
+    <string name="form_vag_supp">Vaginal suppository</string>
+    <string name="form_rect_supp">Rectal suppository</string>
+    <string name="form_sachet">Sachet</string>
+    <string name="form_bags">Powder</string>
+    <string name="form_wash">Wash</string>
+    <string name="form_soap">Soap</string>
+    <string name="form_paste">Paste</string>
+    <string name="form_foam">Foam</string>
+    <string name="route_oral_solid">Tablet / Capsule</string>
+    <string name="route_oral_liquid">Syrup / Drops</string>
+    <string name="route_injection">Injection</string>
+    <string name="route_topical">Topical</string>
+    <string name="route_eye">Eye drops</string>
+    <string name="route_ear">Ear drops</string>
+    <string name="route_spray">Spray</string>
+    <string name="route_inhalation">Inhaler</string>
+    <string name="route_vaginal">Vaginal</string>
+    <string name="route_rectal">Rectal</string>
+    <string name="route_mouth">Mouthwash</string>
+    <string name="route_soap">Soap</string>
+    <string name="route_eff">Effervescent</string>
+
+    <string name="us_label_uses_en">الاستخدامات في الملصق (إنجليزي):</string>
+    <string name="us_label_con_en">موانع الاستخدام في الملصق (إنجليزي):</string>
+    <string name="back">رجوع</string>
+
+    <!-- first run: the index copy takes a moment and the screen must not look frozen -->
+    <string name="loading_index">بنجهز فهرس الأدوية أول مرة…</string>
+
+    <!-- TalkBack: the header actions are glyphs, so the description carries the words and the state -->
+    <string name="fav_add">ضيف للمفضلة</string>
+    <string name="fav_remove">شيل من المفضلة</string>
+    <string name="fav_filter_off">اعرض المفضلة بس</string>
+    <string name="fav_filter_on">اعرض كل الأدوية</string>
+
+    <!-- privacy -->
+    <string name="privacy_open">سياسة الخصوصية</string>
+    <string name="privacy_title">سياسة الخصوصية</string>
+    <string name="privacy_body">آخر تحديث: ديسمبر ٢٠٢٦\n\nدواك فهرس أدوية أوفلاين. السياسة دي بتقول بالظبط إيه اللي بيحصل في بياناتك، ومفيش فيها حاجة مخفية.\n\n١. إحنا مش بنجمع أي بيانات عنك\nمفيش حساب ولا تسجيل، ومفيش أي معلومة عنك أو عن تليفونك بتتبعت لأي حد. التطبيق مش بيعرف مين انت.\n\n٢. التطبيق مش بيطلب أي صلاحية ومش بيدخل على الإنترنت\nمفيش صلاحية كاميرا ولا تخزين ولا موقع ولا إنترنت. فهرس الأدوية كله جوه التطبيق، وعشان كده بيشتغل من غير نت خالص.\n\n٣. المفضلة بتتخزن على تليفونك بس\nلما بتضيف دواء للمفضلة، بيتخزن في ملف جوه التطبيق على تليفونك. الملف ده مش بيطلع من الجهاز ومحدش بيشوفه غيرك. لو مسحت التطبيق، المفضلة بتتمسح معاه.\n\n٤. مفيش إعلانات ولا تحليلات ولا مشاركة مع أي طرف تالت\nمفيش أي مكتبة إعلانات أو تتبع أو تحليلات جوه التطبيق، ومفيش أي بيانات بتتشارك مع أي حد.\n\n٥. معلومات الأدوية مش نصيحة طبية\nالأسعار والاستخدامات والمعلومات في دواك للاسترشاد بس، ومش بديل عن الطبيب أو الصيدلي، ومش تشخيص ولا وصفة. السعر ممكن يكون اتغير، وغياب خانة الموانع مش معناه إن الدوا آمن.\n\n٦. الأطفال\nالتطبيق مش موجّه للأطفال، ومش بيجمع بيانات من أي حد أصلاً.\n\n٧. التغييرات على السياسة\nلو حصل تغيير في السياسة دي، هيتنشر في نفس اللينك اللي وصلت منه، ومعاه تاريخ التحديث فوق.\n\n٨. التواصل\nلأي سؤال عن الخصوصية، استخدم الإيميل الموجود في صفحة التطبيق على جوجل بلاي.</string>
+</resources>

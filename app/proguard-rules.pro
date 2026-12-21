@@ -1,0 +1,4 @@
+-keepattributes LineNumberTable
+-renamesourcefileattribute SourceFile
+-keep class com.abdo.dawak.data.** { *; }
+-keep class com.abdo.dawak.model.** { *; }
